@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Universal Media Widget</string>
+    <string name="service_name">Accès aux sessions média</string>
+
+    <string name="intro">Un widget 4×1 qui affiche et contrôle ce qui joue actuellement sur ton téléphone — peu importe l\'app (Chrome, Brave, YouTube Music, Spotify, Deezer, podcasts, etc).</string>
+
+    <string name="status_granted">✓ Accès autorisé. Ajoute le widget sur ton écran d\'accueil.</string>
+    <string name="status_not_granted">⚠ Accès aux notifications requis pour lire les sessions média des autres apps.</string>
+
+    <string name="btn_grant_permission">Autoriser l\'accès</string>
+    <string name="btn_review_permission">Gérer la permission</string>
+
+    <string name="howto">Comment ajouter le widget :\n1. Long-press sur ton écran d\'accueil\n2. Choisis « Widgets »\n3. Cherche « Universal Media Widget »\n4. Glisse le widget 4×1 vers ton écran\n\nLance ensuite une musique/vidéo dans n\'importe quelle app — le widget se met à jour automatiquement.</string>
+
+    <string name="no_playback">Aucune lecture</string>
+    <string name="permission_needed">Permission requise (tape ici)</string>
+    <string name="unknown_track">Lecture en cours</string>
+    <string name="widget_description">Affiche et contrôle la musique en cours depuis n\'importe quelle app.</string>
+
+    <string name="cover_desc">Pochette</string>
+    <string name="btn_prev_desc">Précédent</string>
+    <string name="btn_play_desc">Lecture / Pause</string>
+    <string name="btn_next_desc">Suivant</string>
+</resources>
